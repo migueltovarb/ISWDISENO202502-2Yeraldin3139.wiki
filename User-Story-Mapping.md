@@ -1,1 +1,1 @@
-aaaa
+![USM](https://github.com/migueltovarb/ISWDISENO202502-2Yeraldin3139/blob/main/diagramas/Captura%20de%20pantalla%202025-11-12%20004112.png)
